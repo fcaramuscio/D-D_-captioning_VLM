@@ -1,0 +1,9 @@
+# Install PyTorch separately using the build appropriate for your CUDA platform.
+transformers>=5.2
+accelerate
+peft
+bitsandbytes
+evaluate
+datasets
+matplotlib
+pillow
